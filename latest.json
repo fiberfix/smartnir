@@ -1,9 +1,9 @@
 {
-  "version": "0.1.4",
+  "version": "0.1.5",
   "app": {
-    "url": "https://github.com/fiberfix/smartnir/releases/download/v0.1.4/Smartnir-Setup.exe",
-    "sha256": "9e84bc7cf8fbd47310e8ba6a17620fad9f9d2d2c600dcef51f74b03c8511d005",
-    "size": 2865101,
-    "sig": "5bNWcJKDudhofsCovYjghbIsEH+S9jvUd8m5PSnXHSep8IxaDFNp/cJborzbppywOYeF5RCCqfUQg3ed6FcoDg=="
+    "url": "https://github.com/fiberfix/smartnir/releases/download/v0.1.5/Smartnir-Setup.exe",
+    "sha256": "edf6459c6a849d51d6cc00ecca74c5cda040f953a28cd52b80a44370500c8397",
+    "size": 2867874,
+    "sig": "TVY6SmOOXVSLdfG21L0YWsH0yED8aiRQ/+31lkQjfv8c5opkEf5zWnNh8D1YOTs0DCKLcN2JcSWj6gsB6s/7Cw=="
   }
 }
