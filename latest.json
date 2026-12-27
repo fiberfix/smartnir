@@ -1,9 +1,16 @@
 {
-  "version": "0.1.5",
+  "version": "0.1.18",
   "app": {
-    "url": "https://github.com/fiberfix/smartnir/releases/download/v0.1.5/Smartnir-Setup.exe",
-    "sha256": "edf6459c6a849d51d6cc00ecca74c5cda040f953a28cd52b80a44370500c8397",
-    "size": 2867874,
-    "sig": "TVY6SmOOXVSLdfG21L0YWsH0yED8aiRQ/+31lkQjfv8c5opkEf5zWnNh8D1YOTs0DCKLcN2JcSWj6gsB6s/7Cw=="
-  }
+    "url": "https://github.com/fiberfix/smartnir/releases/download/v0.1.18/Smartnir-Setup.exe",
+    "sha256": "591bc71693049113210002b23fe30f594e40e736df420d20970a735e0de423f9",
+    "size": 3172846,
+    "sig": "Fp7PxifS7njXQ+v8a3OT7njD2vWbNYCJLclLq74Mp2xYeobvHOZoHUeblaT3JYFUFpP89idMDsYNJ/WbPxwEBQ=="
+  },
+  "notes": [
+    "חלון עדכון חדש: רואים מה התחדש, ובוחרים אם לעדכן עכשיו או אחר כך",
+    "חלון התקדמות שמלווה את ההתקנה עד שהתוכנה נפתחת מחדש",
+    "אם משהו משתבש בעדכון, הגרסה הקודמת חוזרת לבד",
+    "בהגדרות: בדיקת עדכון, ומתי נבדק בפעם האחרונה"
+  ],
+  "notesSig": "EHqk1aX6y+fNBrwwo+gqnY8EcMzXOrtw5YVUzk1N0tzk5l/ZoK6Q/cwn2haURuKfVH4xMRCWv5k0d4uN4FpKDg=="
 }
