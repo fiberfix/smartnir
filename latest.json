@@ -1,17 +1,19 @@
 {
-  "version": "0.1.26",
+  "version": "0.1.39",
   "app": {
-    "url": "https://github.com/fiberfix/smartnir/releases/download/v0.1.26/Smartnir-Setup.exe",
-    "sha256": "576cd70ef035ede933564cbdd4b63dff1089098120eea5a20a6233a7e0130262",
-    "size": 3691384,
-    "sig": "8XfIHp++kGWnfxxGtd8WVX9qMayba9TBVO6HGYuFguMzHnSagxWLZdom5eaFJtL0fK3kb5XRmnwBr2ELqugQAA=="
+    "url": "https://github.com/fiberfix/smartnir/releases/download/v0.1.39/Smartnir-Setup.exe",
+    "sha256": "5ef6e94e9ddb8fe83a5274b0638c977a5fe635504df962d931674b3825d31981",
+    "size": 3968557,
+    "sig": "/A4UVQuzyUBX6Fkqjoq4crFr9CRM76k6/vnimaHse45MC//jTMNqrWt3XEs1lLeKsco1RRHZPxL6ci1H967JDg=="
   },
   "notes": [
-    "תיקון חשוב: החיבור ל-NAS כבר לא משפיע על סיסמאות ש-Windows שומר לתוכנות אחרות. מי שמשתמש בגרסה 0.1.18 עם שם משתמש וסיסמה ל-NAS, כדאי לעדכן",
-    "טלוויזיות LG וסמסונג נשלטות ישירות ברשת הביתית: מצב אמיתי, עוצמה, מקורות ואפליקציות",
-    "מסכים חדשים לסטרימר של Android TV, למקרן קול של LG, לדוד חכם של Switcher ולמאוורר תקרה עם Wi-Fi",
-    "פקודות יוצאות מיד, ופקודת כיבוי לטלוויזיה שאף פעם לא מדליקה אותה",
-    "חלון אחד בלבד: פתיחה חוזרת מציגה את החלון הקיים"
+    "חדש: שליטה בבית מטאבלט. לוח מגע עם החדרים, המכשירים והמצבים, בכהה ובבהיר. מפעילים אותו בהגדרות, תחת \"לוח לטאבלט\"",
+    "אפליקציה לטאבלט אנדרואיד, שיורדת ישר מהמחשב שלך. הלוח על כל המסך, בלי חשבון ובלי חנות",
+    "רק טאבלט שאישרת בקוד חד פעמי יכול להתחבר, רק מהרשת הביתית ובחיבור מוצפן. אפשר לנתק טאבלט בכל רגע",
+    "מצבים לחדר בלחיצה אחת, כמו סרט, שקיעה, יוצאים וחוזרים הביתה. אפשר לערוך אותם, להסתיר ולהוסיף מצבים משלך",
+    "פסי לד: צבע לכל קטע בנפרד, קבוצות של קטעים, ותוכניות שהפס מנגן בעצמו",
+    "מכשיר אחד יכול להופיע בכמה חדרים, ולכל מכשיר אפשר לבחור תמונה",
+    "דוד חכם של Switcher: אחרי ש-Smartnir שמעה ברשת הביתית את המפתח שלו היא נכנסת איתו לבד, ולכן הוא אמור להמשיך לענות גם אחרי חיבור מחדש ל-Wi-Fi"
   ],
-  "notesSig": "ChWzOPnMygfnGyy6AI/xiiqPg0A5VqxeS+wT0kAsj9wSkk5ROAXUzbjQbjNuq4Q+nH+bD3gwsC9Mc1agrsRZAA=="
+  "notesSig": "uRfKEb07tJnw4MqHD2BcR8AMuNj/SLCEfiBmYaB+wLZtU/b6+v1CyzkMHAlyc39aHSKrtQn8u1vIRFy4PmXYCA=="
 }
