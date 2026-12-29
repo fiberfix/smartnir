@@ -1,9 +1,17 @@
 {
-  "version": "0.1.5",
+  "version": "0.1.26",
   "app": {
-    "url": "https://github.com/fiberfix/smartnir/releases/download/v0.1.5/Smartnir-Setup.exe",
-    "sha256": "edf6459c6a849d51d6cc00ecca74c5cda040f953a28cd52b80a44370500c8397",
-    "size": 2867874,
-    "sig": "TVY6SmOOXVSLdfG21L0YWsH0yED8aiRQ/+31lkQjfv8c5opkEf5zWnNh8D1YOTs0DCKLcN2JcSWj6gsB6s/7Cw=="
-  }
+    "url": "https://github.com/fiberfix/smartnir/releases/download/v0.1.26/Smartnir-Setup.exe",
+    "sha256": "576cd70ef035ede933564cbdd4b63dff1089098120eea5a20a6233a7e0130262",
+    "size": 3691384,
+    "sig": "8XfIHp++kGWnfxxGtd8WVX9qMayba9TBVO6HGYuFguMzHnSagxWLZdom5eaFJtL0fK3kb5XRmnwBr2ELqugQAA=="
+  },
+  "notes": [
+    "תיקון חשוב: החיבור ל-NAS כבר לא משפיע על סיסמאות ש-Windows שומר לתוכנות אחרות. מי שמשתמש בגרסה 0.1.18 עם שם משתמש וסיסמה ל-NAS, כדאי לעדכן",
+    "טלוויזיות LG וסמסונג נשלטות ישירות ברשת הביתית: מצב אמיתי, עוצמה, מקורות ואפליקציות",
+    "מסכים חדשים לסטרימר של Android TV, למקרן קול של LG, לדוד חכם של Switcher ולמאוורר תקרה עם Wi-Fi",
+    "פקודות יוצאות מיד, ופקודת כיבוי לטלוויזיה שאף פעם לא מדליקה אותה",
+    "חלון אחד בלבד: פתיחה חוזרת מציגה את החלון הקיים"
+  ],
+  "notesSig": "ChWzOPnMygfnGyy6AI/xiiqPg0A5VqxeS+wT0kAsj9wSkk5ROAXUzbjQbjNuq4Q+nH+bD3gwsC9Mc1agrsRZAA=="
 }
